@@ -1,8 +1,8 @@
 class Phmake < Formula
   desc "Reimplementation of GNU Make in PHP"
   homepage "https://github.com/tamiroh/phmake"
-  url "https://github.com/tamiroh/phmake/releases/download/v0.0.2/phmake.phar"
-  sha256 "8fbcee31f146466770acc7489a670b8b82f8a997803ec699f6dea58c849b30cd"
+  url "https://github.com/tamiroh/phmake/releases/download/v0.0.3/phmake.phar"
+  sha256 "85684bcf02ec3c222c4008dd4e2c845e619cf76d0295d77c21c6938670766f46"
   license "MIT"
 
   depends_on "php"
